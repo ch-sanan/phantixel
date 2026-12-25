@@ -1,0 +1,4 @@
+# Built by the commands in the README
+tests.exe
+*.o
+*.obj
