@@ -38,6 +38,7 @@ Phantixel grew out of two earlier semester projects, PixelCrypt Vault (object-or
 - [Limits](#limits)
 - [Build it yourself](#build-it-yourself)
 - [Repository layout](#repository-layout)
+- [License](#license)
 
 | Document | What's in it |
 |---|---|
@@ -190,6 +191,7 @@ phantixel/
 ├── *.h                 The scanner, cleaner, vault and picture types
 ├── tests.cpp           112 automatic checks
 ├── samples/            11 pictures to try it on
+├── LICENSE             MIT license
 └── docs/
     ├── USAGE.md        How to use every feature
     ├── HOW-IT-WORKS.md Ideas, diagrams and the job of each source file
@@ -197,3 +199,7 @@ phantixel/
 ```
 
 The pictures in `samples` are computer-made and hold only invented data.
+
+## License
+
+Phantixel is released under the [MIT License](LICENSE). You may use, change and share it, as long as you keep the copyright notice. It comes without any warranty.
