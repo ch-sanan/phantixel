@@ -67,7 +67,7 @@ The score is the most serious single finding. Adding findings up would make a fe
 Phantixel doesn't try to cut the bad parts out. It reads the picture and writes a completely new file from it, so anything that isn't needed to show the picture stays behind, even if Phantixel has no idea what it is. Security companies call this content disarm and reconstruction.
 
 ```mermaid
-flowchart LR
+flowchart TB
     O["Original<br/>never changed"] --> P["Read only<br/>the picture"]
     P --> B["Clear the<br/>lowest bits"]
     B --> N["Write a<br/>new file"]

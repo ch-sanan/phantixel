@@ -111,7 +111,7 @@ In PowerShell, type `.\phantixel` when the program is in the current folder. The
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TB
     P["Picture"] --> T{"Which type is it<br/>really?"}
     T --> S["1. Check the<br/>file structure"]
     S --> M["2. Look for messages<br/>in the lowest bits"]
